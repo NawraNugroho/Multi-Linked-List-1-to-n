@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1768118820 source:c:\users\nawra nugroho\cpp\telubranch\branch.cpp
+	"university.h"
+
+1768118834 c:\users\nawra nugroho\cpp\telubranch\university.h
+	<string>
+	<iostream>
+
+1768117745 source:c:\users\nawra nugroho\cpp\telubranch\faculty.cpp
+	"university.h"
+
+1767955601 source:c:\users\nawra nugroho\cpp\telubranch\init.cpp
+	"university.h"
+
+1768119013 source:c:\users\nawra nugroho\cpp\telubranch\main.cpp
+	"university.h"
+
+1768117667 source:c:\users\nawra nugroho\cpp\telubranch\major.cpp
+	"university.h"
+
+1768135300 source:c:\users\nawra nugroho\cpp\telubranch\util.cpp
+	"university.h"
+
